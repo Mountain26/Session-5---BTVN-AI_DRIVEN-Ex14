@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="460" viewBox="0 0 960 460" role="img" aria-labelledby="title desc">
+<title id="title">Phương án B: Dòng thời gian từng ngày</title><desc id="desc">Wireframe lịch theo trục giờ với mỗi phòng một làn. Phương án không chọn.</desc>
+<style>text{font-family:Arial,sans-serif;fill:#1f2937;font-size:16px}.h{font-size:24px;font-weight:bold}.s{fill:#59636e;font-size:14px}</style>
+<rect width="960" height="460" fill="#f6f8fa"/><text x="32" y="45" class="h">Tổng quan — B: Timeline (không chọn)</text><text x="32" y="76" class="s">Wireframe • số minh họa • chỉ lịch hiệu lực</text>
+<rect x="32" y="96" width="896" height="214" rx="10" fill="white" stroke="#e2e4e9"/><text x="50" y="128">Thứ Hai 14/12</text><text x="175" y="161" class="s">08                     10                     12                     14                     16                     18</text>
+<g fill="#eef0f3"><rect x="175" y="178" width="710" height="28" rx="4"/><rect x="175" y="222" width="710" height="28" rx="4"/><rect x="175" y="266" width="710" height="28" rx="4"/></g>
+<text x="50" y="198">Phòng Sen</text><text x="50" y="242">Phòng Trúc</text><text x="50" y="286">Phòng Mai</text><rect x="246" y="178" width="71" height="28" rx="4" fill="#b3121b"/><rect x="565" y="222" width="71" height="28" rx="4" fill="#b3121b"/>
+<rect x="32" y="330" width="896" height="74" rx="10" fill="white" stroke="#e2e4e9"/><text x="50" y="362">Thứ Ba 15/12 — tiếp tục các làn phòng…</text><text x="32" y="438" class="s">Phải cuộn từng ngày; phù hợp xem giờ cụ thể hơn là so sánh cả tuần.</text></svg>
